@@ -1,6 +1,3 @@
-# Student-Performance-Analysis
-SQL + Python Data Analytics Project
-
 # Student Performance Analysis
 
 ## Project Overview
